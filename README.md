@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm Nilesh</h1>
 <h3 align="center">Full Stack Developer • Open Source Contributor • Problem Solver</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nileshtripathy&label=Profile%20views&color=0e75b6&style=flat" alt="nileshtripathy" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nileshtripathy" alt="nileshtripathy" /></a> </p>
-
 - 🔭 I’m currently working on [OpenBankX](https://github.com/nileshtripathy/OpenBankX-2)
 
 - 🌱 I’m currently learning **Java, Advanced SQL, System Design, Backend Development**
